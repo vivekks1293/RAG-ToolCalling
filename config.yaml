@@ -1,0 +1,9 @@
+llm:
+
+  provider: openai
+
+  gemini:
+    model_name: gemini-2.5-flash
+
+  openai:
+    model_name: gpt-4o

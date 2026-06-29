@@ -1,0 +1,14 @@
+[
+  {
+    "query": "What is the deductible rate as of 2025?",
+    "relevant_docs": ["policy_updates.txt"]
+  },
+  {
+    "query": "What does cashless hospitalization mean?",
+    "relevant_docs": ["hospital_faq.txt", "policy_terms.txt"]
+  },
+  {
+    "query": "How to file a claim?",
+    "relevant_docs": ["agent_notes.txt"]
+  }
+]
